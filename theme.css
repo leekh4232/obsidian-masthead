@@ -1,5 +1,5 @@
 /*!
- * Masthead 1.0.1, a theme for Obsidian
+ * Masthead 1.0.2, a theme for Obsidian
  * https://github.com/leekh4232/obsidian-masthead
  * Copyright (c) 2026 Lee Kwangho. Released under the MIT License (see LICENSE).
  *
@@ -326,12 +326,6 @@ body {
   font-size: 14.5px;
 }
 
-/* Folders that contain the open note: colored arrow */
-:is(.mod-left-split, .mod-primary-split) .nav-folder:not(.is-collapsed):has(.nav-file-title.is-active) > .nav-folder-title {
-  --nav-item-color: var(--mh-side-ink-hi);
-  --nav-collapse-icon-color: var(--mh-side-accent);
-}
-
 /* Icon of the selected panel */
 .workspace-split:is(.mod-left-split, .mod-primary-split) .workspace-tabs .workspace-tab-header.is-active .workspace-tab-header-inner-icon,
 .workspace-split:is(.mod-left-split, .mod-primary-split) .workspace-tabs .workspace-tab-header.is-active .workspace-tab-header-inner-icon .svg-icon {
@@ -545,8 +539,11 @@ body {
 }
 
 .markdown-rendered a:is(.internal-link, .external-link) {
-  text-decoration-color: color-mix(in srgb, var(--mh-accent) 35%, transparent);
-  text-underline-offset: 3px;
+  --link-decoration: none;
+  --link-decoration-hover: none;
+  --link-external-decoration: none;
+  --link-external-decoration-hover: none;
+  border-bottom: 1px solid color-mix(in srgb, var(--mh-accent) 35%, transparent);
 }
 
 /* Inline code */
