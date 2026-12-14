@@ -283,6 +283,21 @@ body {
   color: var(--mh-side-ink);
 }
 
+/* Phones and tablets: the app paints the drawer with its own variables, resolved on the body */
+.workspace-drawer.mod-left {
+  --mobile-sidebar-background: var(--mh-side-bg);
+  --raised-background: var(--mh-side-active);
+  --interactive-normal: var(--mh-side-active);
+  --color-accent: var(--mh-side-accent);
+  --search-icon-color: var(--mh-side-ink);
+  --search-clear-button-color: var(--mh-side-ink);
+}
+
+/* The app draws this arrow in black in light mode. The stroke is --mh-side-ink */
+.theme-light .workspace-drawer.mod-left .search-results-info .dropdown {
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23aeb7cb' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M8 9l4-4 4 4M8 15l4 4 4-4'/%3E%3C/svg%3E");
+}
+
 .workspace-split:is(.mod-left-split, .mod-primary-split) .workspace-tabs,
 .workspace-split:is(.mod-left-split, .mod-primary-split) .workspace-tab-header-container,
 .workspace-split:is(.mod-left-split, .mod-primary-split) .workspace-leaf-content,
