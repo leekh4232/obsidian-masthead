@@ -374,7 +374,8 @@ body {
 
 /* Masthead: the file name as a magazine title, followed by the properties */
 .inline-title {
-  font-size: clamp(2rem, 1.25rem + 3vw, 2.75rem);
+  /* The zoom comes from the Masthead Controls plugin, 1 without it */
+  font-size: calc(clamp(2rem, 1.25rem + 3vw, 2.75rem) * var(--masthead-controls-zoom, 1));
   font-weight: 800;
   line-height: 1.18;
   letter-spacing: -0.03em;
@@ -405,7 +406,7 @@ body {
 
 .metadata-property[data-property-key="description"] .metadata-input-longtext {
   padding: 0;
-  font-size: 1.2rem;
+  font-size: calc(1.2rem * var(--masthead-controls-zoom, 1));
   line-height: 1.6;
   color: var(--mh-sub);
 }
@@ -430,7 +431,7 @@ body {
 .markdown-reading-view .metadata-property {
   flex: 0 0 auto;
   width: auto;
-  font-size: 0.8125rem;
+  font-size: calc(0.8125rem * var(--masthead-controls-zoom, 1));
 }
 
 .markdown-reading-view .metadata-property[data-property-key="description"] {
