@@ -49,6 +49,10 @@ No font files are included. The theme only names fonts and uses the first one in
 
 You can choose other fonts under **Settings → Appearance**.
 
+## Reading controls
+
+The companion plugin [Masthead Controls](https://github.com/leekh4232/obsidian-masthead-controls) adds buttons for note width, text size and light or dark mode at the top of each note. The theme works without it.
+
 ## Customize
 
 Colors are CSS variables that start with `--mh-`, listed at the top of `theme.css`. Override them in a CSS snippet:
@@ -101,6 +105,10 @@ Colors are CSS variables that start with `--mh-`, listed at the top of `theme.cs
 ### 글꼴
 
 글꼴 파일은 들어 있지 않습니다. 이름만 지정하므로 기기에 설치된 글꼴을 쓰고, 없으면 시스템 글꼴로 보입니다. 화면은 Pretendard, 본문은 Noto Sans KR, 코드는 D2Coding입니다.
+
+### 읽기 화면 조절
+
+함께 쓰는 플러그인 [Masthead Controls](https://github.com/leekh4232/obsidian-masthead-controls)를 설치하면 노트 위쪽에 본문 넓이, 글자 크기, 라이트/다크 단추가 생깁니다. 플러그인 없이도 테마는 그대로 동작합니다.
 
 ### 색 바꾸기
 
