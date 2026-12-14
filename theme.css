@@ -255,6 +255,8 @@ body {
   --ribbon-background: var(--mh-side-bg);
   --ribbon-background-collapsed: var(--mh-side-bg);
   --search-result-background: var(--mh-side-active);
+  --search-icon-color: var(--mh-side-ink);
+  --search-clear-button-color: var(--mh-side-ink);
   --scrollbar-thumb-bg: var(--mh-side-line);
   --scrollbar-active-thumb-bg: var(--mh-side-title);
 
@@ -289,12 +291,10 @@ body {
   --raised-background: var(--mh-side-active);
   --interactive-normal: var(--mh-side-active);
   --color-accent: var(--mh-side-accent);
-  --search-icon-color: var(--mh-side-ink);
-  --search-clear-button-color: var(--mh-side-ink);
 }
 
 /* The app draws this arrow in black in light mode. The stroke is --mh-side-ink */
-.theme-light .workspace-drawer.mod-left .search-results-info .dropdown {
+.theme-light :is(.mod-left-split, .mod-primary-split, .workspace-drawer.mod-left) .search-results-info .dropdown {
   background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23aeb7cb' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M8 9l4-4 4 4M8 15l4 4 4-4'/%3E%3C/svg%3E");
 }
 
@@ -363,6 +363,11 @@ body {
   --nav-item-background-hover: transparent;
   --nav-item-weight-active: 600;
   --icon-color-active: var(--mh-accent);
+}
+
+/* Shortcuts in the command palette: the app uses the code color, which is for dark blocks here */
+.theme-light .suggestion-hotkey {
+  color: var(--mh-sub);
 }
 
 /* ================= 4. Note body, title and properties ================= */
