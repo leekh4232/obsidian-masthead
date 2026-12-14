@@ -1,5 +1,5 @@
 /*!
- * Masthead 1.0.2, a theme for Obsidian
+ * Masthead 1.0.3, a theme for Obsidian
  * https://github.com/leekh4232/obsidian-masthead
  * Copyright (c) 2026 Lee Kwangho. Released under the MIT License (see LICENSE).
  *
@@ -783,4 +783,15 @@ body {
 /* Tables and callouts in Live Preview use the rules of sections 5 and 6 */
 .markdown-source-view.mod-cm6 .cm-table-widget .table-wrapper {
   width: 100%;
+}
+
+/* Jupyter Notebook plugin: its code cells sit on the dark code background in both modes */
+.ipynb-code-background .ipynb-code-cell .ipynb-code {
+  --text-normal: var(--code-normal);
+  --text-muted: var(--code-comment);
+  --background-secondary: color-mix(in srgb, var(--code-normal) 10%, var(--code-background));
+}
+
+.ipynb-code-background .ipynb-code-cell .ipynb-code .cm-content {
+  color: var(--code-normal);
 }
